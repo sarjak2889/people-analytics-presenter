@@ -1,0 +1,649 @@
+{
+  "kpis": {
+    "active_headcount": 434,
+    "female_pct": 29.5,
+    "span_of_control_median": 24.5,
+    "attrition_pct": 13.2,
+    "engagement_avg": 73.6,
+    "recruitment": {
+      "cost_per_hire": 8050.75,
+      "time_to_fill_days_median": 26,
+      "offer_acceptance_pct": 78.7,
+      "agency_mix_pct": 31.3,
+      "quality_of_hire_pct": 65.7
+    },
+    "productivity": {
+      "utilization_pct": 77.8,
+      "billability_pct": 74.6,
+      "realization_usd_per_hr": 77.35,
+      "on_time_delivery_pct": 87.7
+    },
+    "payroll": {
+      "accuracy_pct": 98.8,
+      "on_time_pct": 97.0,
+      "retro_pct": 1.6,
+      "ot_cost_pct": 6.2,
+      "variance_vs_forecast_pct": 0.0
+    },
+    "training": {
+      "completion_pct": 87.0,
+      "certification_compliance_pct": 92.2,
+      "avg_time_to_proficiency_days": 59,
+      "learning_hours_per_person": 15.7
+    }
+  },
+  "diversity_by_grade": [
+    {
+      "grade": "G1",
+      "Female": 13,
+      "Male": 34
+    },
+    {
+      "grade": "G2",
+      "Female": 19,
+      "Male": 41
+    },
+    {
+      "grade": "G3",
+      "Female": 12,
+      "Male": 36
+    },
+    {
+      "grade": "G4",
+      "Female": 16,
+      "Male": 34
+    },
+    {
+      "grade": "G5",
+      "Female": 12,
+      "Male": 38
+    },
+    {
+      "grade": "G6",
+      "Female": 18,
+      "Male": 45
+    },
+    {
+      "grade": "G7",
+      "Female": 20,
+      "Male": 40
+    },
+    {
+      "grade": "G8",
+      "Female": 18,
+      "Male": 38
+    }
+  ],
+  "timeseries": {
+    "hires": [
+      {
+        "month": "2018-01",
+        "hires": 1
+      },
+      {
+        "month": "2018-02",
+        "hires": 4
+      },
+      {
+        "month": "2018-03",
+        "hires": 4
+      },
+      {
+        "month": "2018-04",
+        "hires": 3
+      },
+      {
+        "month": "2018-05",
+        "hires": 4
+      },
+      {
+        "month": "2018-06",
+        "hires": 1
+      },
+      {
+        "month": "2018-08",
+        "hires": 3
+      },
+      {
+        "month": "2018-09",
+        "hires": 4
+      },
+      {
+        "month": "2018-10",
+        "hires": 9
+      },
+      {
+        "month": "2018-11",
+        "hires": 3
+      },
+      {
+        "month": "2018-12",
+        "hires": 2
+      },
+      {
+        "month": "2019-01",
+        "hires": 4
+      },
+      {
+        "month": "2019-02",
+        "hires": 1
+      },
+      {
+        "month": "2019-03",
+        "hires": 3
+      },
+      {
+        "month": "2019-04",
+        "hires": 1
+      },
+      {
+        "month": "2019-05",
+        "hires": 4
+      },
+      {
+        "month": "2019-06",
+        "hires": 1
+      },
+      {
+        "month": "2019-07",
+        "hires": 2
+      },
+      {
+        "month": "2019-08",
+        "hires": 3
+      },
+      {
+        "month": "2019-10",
+        "hires": 3
+      },
+      {
+        "month": "2019-11",
+        "hires": 2
+      },
+      {
+        "month": "2019-12",
+        "hires": 10
+      },
+      {
+        "month": "2020-01",
+        "hires": 2
+      },
+      {
+        "month": "2020-02",
+        "hires": 2
+      },
+      {
+        "month": "2020-03",
+        "hires": 1
+      },
+      {
+        "month": "2020-04",
+        "hires": 4
+      },
+      {
+        "month": "2020-05",
+        "hires": 4
+      },
+      {
+        "month": "2020-06",
+        "hires": 1
+      },
+      {
+        "month": "2020-07",
+        "hires": 2
+      },
+      {
+        "month": "2020-08",
+        "hires": 1
+      },
+      {
+        "month": "2020-09",
+        "hires": 3
+      },
+      {
+        "month": "2020-10",
+        "hires": 3
+      },
+      {
+        "month": "2020-11",
+        "hires": 2
+      },
+      {
+        "month": "2020-12",
+        "hires": 4
+      },
+      {
+        "month": "2021-01",
+        "hires": 3
+      },
+      {
+        "month": "2021-02",
+        "hires": 3
+      },
+      {
+        "month": "2021-03",
+        "hires": 5
+      },
+      {
+        "month": "2021-04",
+        "hires": 4
+      },
+      {
+        "month": "2021-05",
+        "hires": 13
+      },
+      {
+        "month": "2021-06",
+        "hires": 1
+      },
+      {
+        "month": "2021-07",
+        "hires": 2
+      },
+      {
+        "month": "2021-08",
+        "hires": 4
+      },
+      {
+        "month": "2021-09",
+        "hires": 4
+      },
+      {
+        "month": "2021-10",
+        "hires": 5
+      },
+      {
+        "month": "2021-11",
+        "hires": 4
+      },
+      {
+        "month": "2021-12",
+        "hires": 2
+      },
+      {
+        "month": "2022-01",
+        "hires": 2
+      },
+      {
+        "month": "2022-03",
+        "hires": 3
+      },
+      {
+        "month": "2022-04",
+        "hires": 4
+      },
+      {
+        "month": "2022-05",
+        "hires": 2
+      },
+      {
+        "month": "2022-06",
+        "hires": 10
+      },
+      {
+        "month": "2022-07",
+        "hires": 4
+      },
+      {
+        "month": "2022-08",
+        "hires": 8
+      },
+      {
+        "month": "2022-09",
+        "hires": 7
+      },
+      {
+        "month": "2022-10",
+        "hires": 2
+      },
+      {
+        "month": "2022-11",
+        "hires": 4
+      },
+      {
+        "month": "2022-12",
+        "hires": 3
+      },
+      {
+        "month": "2023-01",
+        "hires": 4
+      },
+      {
+        "month": "2023-02",
+        "hires": 4
+      },
+      {
+        "month": "2023-03",
+        "hires": 6
+      },
+      {
+        "month": "2023-04",
+        "hires": 5
+      },
+      {
+        "month": "2023-05",
+        "hires": 4
+      },
+      {
+        "month": "2023-06",
+        "hires": 3
+      },
+      {
+        "month": "2023-07",
+        "hires": 5
+      },
+      {
+        "month": "2023-08",
+        "hires": 3
+      },
+      {
+        "month": "2023-09",
+        "hires": 4
+      },
+      {
+        "month": "2023-11",
+        "hires": 3
+      },
+      {
+        "month": "2023-12",
+        "hires": 4
+      },
+      {
+        "month": "2024-02",
+        "hires": 3
+      },
+      {
+        "month": "2024-03",
+        "hires": 6
+      },
+      {
+        "month": "2024-04",
+        "hires": 4
+      },
+      {
+        "month": "2024-05",
+        "hires": 5
+      },
+      {
+        "month": "2024-06",
+        "hires": 3
+      },
+      {
+        "month": "2024-07",
+        "hires": 3
+      },
+      {
+        "month": "2024-08",
+        "hires": 5
+      },
+      {
+        "month": "2024-09",
+        "hires": 1
+      },
+      {
+        "month": "2024-10",
+        "hires": 2
+      },
+      {
+        "month": "2024-11",
+        "hires": 2
+      },
+      {
+        "month": "2024-12",
+        "hires": 2
+      },
+      {
+        "month": "2025-01",
+        "hires": 1
+      },
+      {
+        "month": "2025-02",
+        "hires": 1
+      },
+      {
+        "month": "2025-03",
+        "hires": 4
+      },
+      {
+        "month": "2025-04",
+        "hires": 4
+      },
+      {
+        "month": "2025-05",
+        "hires": 3
+      },
+      {
+        "month": "2025-06",
+        "hires": 3
+      },
+      {
+        "month": "2025-07",
+        "hires": 2
+      },
+      {
+        "month": "2025-08",
+        "hires": 1
+      }
+    ],
+    "separations": [
+      {
+        "month": "2019-07",
+        "separations": 1
+      },
+      {
+        "month": "2019-09",
+        "separations": 1
+      },
+      {
+        "month": "2019-11",
+        "separations": 1
+      },
+      {
+        "month": "2020-05",
+        "separations": 1
+      },
+      {
+        "month": "2021-02",
+        "separations": 1
+      },
+      {
+        "month": "2021-03",
+        "separations": 1
+      },
+      {
+        "month": "2021-07",
+        "separations": 1
+      },
+      {
+        "month": "2021-09",
+        "separations": 1
+      },
+      {
+        "month": "2021-12",
+        "separations": 1
+      },
+      {
+        "month": "2022-02",
+        "separations": 1
+      },
+      {
+        "month": "2022-04",
+        "separations": 1
+      },
+      {
+        "month": "2022-06",
+        "separations": 1
+      },
+      {
+        "month": "2022-08",
+        "separations": 1
+      },
+      {
+        "month": "2022-09",
+        "separations": 1
+      },
+      {
+        "month": "2022-10",
+        "separations": 3
+      },
+      {
+        "month": "2022-11",
+        "separations": 2
+      },
+      {
+        "month": "2022-12",
+        "separations": 2
+      },
+      {
+        "month": "2023-01",
+        "separations": 1
+      },
+      {
+        "month": "2023-02",
+        "separations": 3
+      },
+      {
+        "month": "2023-05",
+        "separations": 1
+      },
+      {
+        "month": "2023-07",
+        "separations": 1
+      },
+      {
+        "month": "2023-08",
+        "separations": 1
+      },
+      {
+        "month": "2023-09",
+        "separations": 2
+      },
+      {
+        "month": "2023-11",
+        "separations": 1
+      },
+      {
+        "month": "2024-02",
+        "separations": 2
+      },
+      {
+        "month": "2024-03",
+        "separations": 1
+      },
+      {
+        "month": "2024-04",
+        "separations": 1
+      },
+      {
+        "month": "2024-05",
+        "separations": 2
+      },
+      {
+        "month": "2024-06",
+        "separations": 1
+      },
+      {
+        "month": "2024-08",
+        "separations": 2
+      },
+      {
+        "month": "2024-09",
+        "separations": 2
+      },
+      {
+        "month": "2024-10",
+        "separations": 3
+      },
+      {
+        "month": "2024-11",
+        "separations": 1
+      },
+      {
+        "month": "2024-12",
+        "separations": 3
+      },
+      {
+        "month": "2025-01",
+        "separations": 1
+      },
+      {
+        "month": "2025-02",
+        "separations": 2
+      },
+      {
+        "month": "2025-03",
+        "separations": 1
+      },
+      {
+        "month": "2025-04",
+        "separations": 4
+      },
+      {
+        "month": "2025-05",
+        "separations": 1
+      },
+      {
+        "month": "2025-06",
+        "separations": 5
+      },
+      {
+        "month": "2025-07",
+        "separations": 3
+      },
+      {
+        "month": "NaT",
+        "separations": 434
+      }
+    ],
+    "utilization": [
+      {
+        "month": "2024-09",
+        "utilization": 77.6
+      },
+      {
+        "month": "2024-10",
+        "utilization": 78.4
+      },
+      {
+        "month": "2024-11",
+        "utilization": 77.6
+      },
+      {
+        "month": "2024-12",
+        "utilization": 78.3
+      },
+      {
+        "month": "2025-01",
+        "utilization": 78.8
+      },
+      {
+        "month": "2025-02",
+        "utilization": 77.3
+      },
+      {
+        "month": "2025-03",
+        "utilization": 78.6
+      },
+      {
+        "month": "2025-04",
+        "utilization": 78.1
+      },
+      {
+        "month": "2025-05",
+        "utilization": 76.8
+      },
+      {
+        "month": "2025-06",
+        "utilization": 77.8
+      },
+      {
+        "month": "2025-07",
+        "utilization": 78.2
+      },
+      {
+        "month": "2025-08",
+        "utilization": 76.7
+      }
+    ]
+  }
+}

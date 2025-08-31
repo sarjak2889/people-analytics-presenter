@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+body { @apply bg-white text-slate-900; }
+.card { @apply rounded-2xl shadow-sm border border-slate-200 p-5 bg-white; }
+.kpi { @apply text-sm text-slate-500; }
+.kpi-value { @apply text-2xl font-semibold text-dpwNavy; }
+.nav { @apply sticky top-0 z-10 bg-white/80 backdrop-blur border-b border-slate-100; }
+.brand { @apply font-semibold tracking-wide text-dpwNavy; }
